@@ -1,0 +1,20 @@
+{
+  "name": "baycomp",
+  "package": "baycomp",
+  "version": "1.0.0",
+  "title": "مكتبة baycomp — مكتبة baycomp للغة APL للغة APL",
+  "description": "مكتبة baycomp للغة APL. كلمات عربية للغة APL تلف حزمة baycomp.",
+  "entry": "baycomp_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "baycomp"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "baycomp"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-baycomp"
+}
